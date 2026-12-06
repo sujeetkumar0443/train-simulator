@@ -31,6 +31,7 @@ public class GameManager : MonoBehaviour
     public GameObject LevelFailedPanal;
     public GameObject Singnals;
     public Text[] Totalcash;
+    const int LevelReward = 800;   // coins for finishing a level
     private bool levelCompleted = false;
     public Text[] timerTexts;
     private float elapsedTime;
@@ -38,11 +39,15 @@ public class GameManager : MonoBehaviour
     Trigger trigger;
     public AudioSource horn;
     public Button skip;
+    private int lastShownSecond = -1;
     private void Update()
     {
-        if (!levelCompleted)
+        if (levelCompleted) return;
+        elapsedTime += Time.deltaTime;
+        int wholeSeconds = Mathf.FloorToInt(elapsedTime);
+        if (wholeSeconds != lastShownSecond)
         {
-            elapsedTime += Time.deltaTime;
+            lastShownSecond = wholeSeconds;
             UpdateTimerDisplay();
         }
     }
@@ -71,24 +76,9 @@ public class GameManager : MonoBehaviour
                 game.SetActive(false);
             }
         }
-        if (MainMenu.level == 1)
+        else if (MainMenu.level >= 1 && MainMenu.level <= 4)
         {
-            StartCoroutine(Lvls(StartTimelines[1], Trains[1]));
-
-        }
-        if (MainMenu.level == 2)
-        {
-            StartCoroutine(Lvls(StartTimelines[2], Trains[2]));
-
-        }
-        if (MainMenu.level == 3)
-        {
-            StartCoroutine(Lvls(StartTimelines[3], Trains[3]));
-
-        }
-        if (MainMenu.level == 4)
-        {
-            StartCoroutine(Lvls(StartTimelines[4], Trains[4]));
+            StartCoroutine(Lvls(StartTimelines[MainMenu.level], Trains[MainMenu.level]));
         }
         if (AdsManager.instance != null) AdsManager.instance.showAdmobAdpativeBannerTop();
         if (AdsManager.instance != null) AdsManager.instance.hideAdmobBottomLeftBanner();
@@ -182,15 +172,22 @@ public class GameManager : MonoBehaviour
     {
         Isright = true;
     }
+    void ShowInterstitial()
+    {
+        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+    }
+    void ShowEndBanner()
+    {
+        if (AdsManager.instance != null) AdsManager.instance.showAdMobRectangleBannerBottomLeft();
+    }
     public void LevelComplete()
     {
         StartCoroutine(End(LevelCompletePanal));
         SaveService.SetLevelState(MainMenu.level, SaveService.LevelCompleted);
-        int levelPoints = 800;
-        SaveService.Coins = SaveService.Coins + levelPoints;
+        SaveService.Coins = SaveService.Coins + LevelReward;
         UpdateCashUI();
-        if (AdsManager.instance != null) AdsManager.instance.showAdMobRectangleBannerBottomLeft();
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowEndBanner();
+        ShowInterstitial();
     }
     public void UpdateCashUI()
     {
@@ -208,8 +205,8 @@ public class GameManager : MonoBehaviour
     {
         Singnals.SetActive(false);
         StartCoroutine(End(LevelFailedPanal));
-        if (AdsManager.instance != null) AdsManager.instance.showAdMobRectangleBannerBottomLeft();
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowEndBanner();
+        ShowInterstitial();
 
     }
     IEnumerator End(GameObject Panal)
@@ -240,7 +237,7 @@ public class GameManager : MonoBehaviour
     public void Home() { StartCoroutine(Reloads(0)); }
     IEnumerator Reload(int scene)
     {
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowInterstitial();
         Time.timeScale = 1;
         Loading.SetActive(true);
         yield return new WaitForSeconds(3);
@@ -248,7 +245,7 @@ public class GameManager : MonoBehaviour
     }
     IEnumerator Reloads(int scenee)
     {
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowInterstitial();
         Time.timeScale = 1; 
         yield return new WaitForSeconds(0.01f);
         SceneManager.LoadScene(scenee);
@@ -337,7 +334,7 @@ public class GameManager : MonoBehaviour
     }
     public void Pause()
     {
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowInterstitial();
         Time.timeScale = 0;
         AudioListener.volume = 0;
         Canvas.gameObject.SetActive(false);
@@ -345,7 +342,7 @@ public class GameManager : MonoBehaviour
     }
     public void Resume()
     {
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowInterstitial();
         Time.timeScale = 1;
         AudioListener.volume = 1;
         Canvas.gameObject.SetActive(true);
@@ -354,7 +351,7 @@ public class GameManager : MonoBehaviour
 
     public void Skips()
     {
-        if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
+        ShowInterstitial();
         if (MainMenu.level == 0)
         {
 
