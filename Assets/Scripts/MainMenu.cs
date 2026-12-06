@@ -27,14 +27,14 @@ public class MainMenu : MonoBehaviour
     {
         if (AdsManager.instance != null)
             AdsManager.instance.hideAdmobTopBanner(); // no banner on the menu: it covers the UI
-        PlayerPrefs.SetInt("myPref", 0);
+        SaveService.ProfileDone = false;
 
         Instance = this;
         Time.timeScale = 1f;
         AudioListener.volume = 1f;
         for (int i = 0; i < LevelButton.Length; i++)
         {
-            int levelState = PlayerPrefs.GetInt("levels" + i, 0);
+            int levelState = SaveService.GetLevelState(i);
             if (i == 0)
             {
                 LevelButton[i].GetComponent<Button>().interactable = true;
@@ -52,7 +52,7 @@ public class MainMenu : MonoBehaviour
             }
             else
             {
-                int prevLevelState = PlayerPrefs.GetInt("levels" + (i - 1), 0);
+                int prevLevelState = SaveService.GetLevelState(i - 1);
 
                 if (prevLevelState == 2)
                 {
@@ -80,12 +80,12 @@ public class MainMenu : MonoBehaviour
     }
     public void MarkPanelsAsShown()
     {
-        PlayerPrefs.SetInt(HasShownPanelsKey, 1);
+        SaveService.PanelsShown = true;
 
     }
     public void UpdateCashUI()
     {
-        int totalCash = PlayerPrefs.GetInt("TotalCash", 0);
+        int totalCash = SaveService.Coins;
 
         for (int i = 0; i < Totalcash.Length; i++)
         {
@@ -142,11 +142,11 @@ public class MainMenu : MonoBehaviour
         loading.SetActive(true);
         yield return new WaitForSeconds(3);
         loading.SetActive(false);
-        if (PlayerPrefs.GetInt(HasShownPanelsKey, 0) == 0)
+        if (!SaveService.PanelsShown)
         {
             Prefpanels.SetActive(true);
-            PlayerPrefs.SetInt(HasShownPanelsKey, 1);
-            PlayerPrefs.Save();
+            SaveService.PanelsShown = true;
+            SaveService.Save();
             back.gameObject.SetActive(false);
         }
         else
@@ -168,7 +168,7 @@ public class MainMenu : MonoBehaviour
     {
         //if (AdsManager.instance != null)
         //    AdsManager.instance.ShowRewardedVideo();
-        if (PlayerPrefs.GetInt(HasShownPanelsKey, 0) == 0)
+        if (!SaveService.PanelsShown)
         {
             Prefpanels.SetActive(true);
 
@@ -198,8 +198,8 @@ public class MainMenu : MonoBehaviour
 
     public void profilepanal()
     {
-        int prefValue = PlayerPrefs.GetInt("myPref");
-        if (prefValue == 1)
+        bool prefValue = SaveService.ProfileDone;
+        if (prefValue)
         {
             finalprofile.SetActive(false);
             Mainmenu.SetActive(true);
@@ -213,8 +213,8 @@ public class MainMenu : MonoBehaviour
     }
     public void MakePrefOne()
     {
-        PlayerPrefs.SetInt("myPref", 1);
-        PlayerPrefs.Save();
+        SaveService.ProfileDone = true;
+        SaveService.Save();
     }
     public void Intersialad()
     {

@@ -33,7 +33,7 @@ public class SevenDayRewards : MonoBehaviour
     // Safe load: never throws on a bad / old-format / other-language date string
     static DateTime LoadClaimTime()
     {
-        string raw = PlayerPrefs.GetString("LastClaimTime", "");
+        string raw = SaveService.LastClaimTime;
         DateTime dt;
         if (!string.IsNullOrEmpty(raw))
         {
@@ -47,7 +47,7 @@ public class SevenDayRewards : MonoBehaviour
     {
         // Load last claim time and current day
         lastClaimTime = LoadClaimTime();
-        currentDay = PlayerPrefs.GetInt("CurrentDay", 0);
+        currentDay = SaveService.RewardDay;
 
         for (int i = 0; i < rewardButtons.Length; i++)
         {
@@ -146,7 +146,7 @@ public class SevenDayRewards : MonoBehaviour
         //StartCoroutine(Coinss());
         claimButton.interactable = true;
         isRewardSelected = false; // Reset the selection flag
-        Debug.Log("Total Cash: " + PlayerPrefs.GetInt("TotalCash", 0));
+        Debug.Log("Total Cash: " + SaveService.Coins);
         if (AdsManager.instance != null) AdsManager.instance.ShowRewardedVideo();
 
     }
@@ -171,7 +171,7 @@ public class SevenDayRewards : MonoBehaviour
 
         // Update last claim time and increment the current day
         lastClaimTime = DateTime.Now;
-        PlayerPrefs.SetString("LastClaimTime", lastClaimTime.ToString("o", System.Globalization.CultureInfo.InvariantCulture));
+        SaveService.LastClaimTime = lastClaimTime.ToString("o", System.Globalization.CultureInfo.InvariantCulture);
 
         claimedImages[dayIndex].SetActive(true);
         lockImages[dayIndex].SetActive(false);
@@ -201,16 +201,16 @@ public class SevenDayRewards : MonoBehaviour
             countDownImages[currentDay].SetActive(true);
         }
        // main.UpdateTotalScoreUI();
-        PlayerPrefs.SetInt("CurrentDay", currentDay);
-        PlayerPrefs.Save();
+        SaveService.RewardDay = currentDay;
+        SaveService.Save();
     }
     void UpdateTotalScore(int bonus)
     {
-        int currentCash = PlayerPrefs.GetInt("TotalCash", 0);  // Use unified cash key
+        int currentCash = SaveService.Coins;  // Use unified cash key
         int updatedCash = currentCash + bonus;
 
-        PlayerPrefs.SetInt("TotalCash", updatedCash);
-        PlayerPrefs.Save();
+        SaveService.Coins = updatedCash;
+        SaveService.Save();
 
         // Update all linked UI elements in the MainMenu
         if (main != null && main.Totalcash.Length > 0)

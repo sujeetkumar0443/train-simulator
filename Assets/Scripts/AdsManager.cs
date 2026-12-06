@@ -874,7 +874,7 @@ public class AdsManager : MonoBehaviour
         if (completed)
         {
             int levelPoints = 800;
-            PlayerPrefs.SetInt("TotalCash", PlayerPrefs.GetInt("TotalCash") + levelPoints);
+            SaveService.Coins = SaveService.Coins + levelPoints;
         }
         else
         {

@@ -33,8 +33,8 @@ public class TrainCatalog : ScriptableObject
     {
         get
         {
-            int i = PlayerPrefs.GetInt("Player", 0);
-            if (PlayerPrefs.GetInt("Vehicle" + i, i == 0 ? 1 : 0) != 1) i = 0;
+            int i = SaveService.SelectedTrain;
+            if (!SaveService.IsTrainOwned(i)) i = 0;
             var c = Get();
             int n = c != null && c.trains != null ? c.trains.Length : 1;
             return Mathf.Clamp(i, 0, Mathf.Max(0, n - 1));

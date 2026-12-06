@@ -18,17 +18,9 @@ public class VehicleSelection : MonoBehaviour
 
         Time.timeScale = 1.0f;
         Screen.sleepTimeout = SleepTimeout.NeverSleep;
-        PlayerPrefs.SetInt("Vehicle0", 1);
-        totalCoins.text = PlayerPrefs.GetInt("TotalCash").ToString();
-        _index = Mathf.Clamp(PlayerPrefs.GetInt("Player", 0), 0, Vehicle.Length - 1);
-
-        if (PlayerPrefs.GetInt("UnlockAllCars") == 1)
-        {
-            for (int i = 0; i < Vehicle.Length; i++)
-            {
-                PlayerPrefs.SetInt("Vehicle" + i, 1);
-            }
-        }
+        SaveService.UnlockTrain(0);
+        totalCoins.text = SaveService.Coins.ToString();
+        _index = Mathf.Clamp(SaveService.SelectedTrain, 0, Vehicle.Length - 1);
         SetVehicle();
     }
     public void Left()
@@ -74,13 +66,13 @@ public class VehicleSelection : MonoBehaviour
     }
     public void Buy()
     {
-        if (PlayerPrefs.GetInt("Vehicle" + _index) != 1)
+        if (!SaveService.IsTrainOwned(_index))
         {
-            if (PlayerPrefs.GetInt("TotalCash") >= PriceOf(_index))
+            if (SaveService.Coins >= PriceOf(_index))
             {
-                PlayerPrefs.SetInt("TotalCash", PlayerPrefs.GetInt("TotalCash") - PriceOf(_index));
-                PlayerPrefs.SetInt("Vehicle" + _index, 1);
-                PlayerPrefs.SetInt("Player", _index);
+                SaveService.Coins = SaveService.Coins - PriceOf(_index);
+                SaveService.UnlockTrain(_index);
+                SaveService.SelectedTrain = _index;
             }
             else
             {
@@ -107,7 +99,7 @@ public class VehicleSelection : MonoBehaviour
 
     void SetVehicle()
     {
-        if (PlayerPrefs.GetInt("Vehicle" + _index) != 1)
+        if (!SaveService.IsTrainOwned(_index))
         {
             price.text = PriceOf(_index).ToString();
             lockImage.SetActive(true);
@@ -123,7 +115,7 @@ public class VehicleSelection : MonoBehaviour
             buyButton.SetActive(false);
             selectButton.SetActive(true);
         }
-        totalCoins.text = PlayerPrefs.GetInt("TotalCash").ToString();
+        totalCoins.text = SaveService.Coins.ToString();
         DisableAllVehicles();
         if (Vehicle.Length > 0 && Vehicle[_index] != null) Vehicle[_index].SetActive(true);
         if (BtnLeft != null) BtnLeft.SetActive(_index > 0);
@@ -153,7 +145,7 @@ public class VehicleSelection : MonoBehaviour
     }
     public void Select()
     {
-        if (PlayerPrefs.GetInt("Vehicle" + _index) == 1) PlayerPrefs.SetInt("Player", _index);
+        if (SaveService.IsTrainOwned(_index)) SaveService.SelectedTrain = _index;
         //Main.Panels[7].SetActive(false);
         //Main.Panels[3].SetActive(true);
     }
@@ -181,10 +173,10 @@ public class VehicleSelection : MonoBehaviour
 public void UnlockVehicleFree()
 {
 
-    if (PlayerPrefs.GetInt("Vehicle" + _index) != 1)
+    if (!SaveService.IsTrainOwned(_index))
     {
-        PlayerPrefs.SetInt("Vehicle" + _index, 1); 
-        PlayerPrefs.SetInt("Player", _index); 
+        SaveService.UnlockTrain(_index); 
+        SaveService.SelectedTrain = _index; 
         SetVehicle(); 
         Debug.Log("Vehicle " + _index + " unlocked for free!");
     }

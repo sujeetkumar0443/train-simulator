@@ -26,8 +26,8 @@ public class ProfileData : MonoBehaviour
     private void Start()
     {
         // Load saved player name & age
-        string savedName = PlayerPrefs.GetString("PlayerName", "");
-        string savedAge = PlayerPrefs.GetString("PlayerAge", "");
+        string savedName = SaveService.PlayerName;
+        string savedAge = SaveService.PlayerAge;
 
         // Fill input fields if assigned
         if (nameInputField != null) nameInputField.text = savedAge;      // Age input
@@ -39,9 +39,9 @@ public class ProfileData : MonoBehaviour
        
 
         // Load selected profile index and apply
-        int savedProfile = PlayerPrefs.GetInt("Profile", 0);
+        int savedProfile = SaveService.Avatar;
         ApplyProfile(savedProfile);
-        int Country = PlayerPrefs.GetInt("Country", 0);
+        int Country = SaveService.Country;
         ApplyCountry(Country);
 
         // Button listeners (unchanged)
@@ -66,9 +66,9 @@ public class ProfileData : MonoBehaviour
         string age = nameInputField.text;         // Age input
         string playerName = nameInputField2.text; // Name input
 
-        PlayerPrefs.SetString("PlayerAge", age);
-        PlayerPrefs.SetString("PlayerName", playerName);
-        PlayerPrefs.Save();
+        SaveService.PlayerAge = age;
+        SaveService.PlayerName = playerName;
+        SaveService.Save();
 
         // Update display texts safely
         if (displayAgeText != null) displayAgeText.text = age;
@@ -86,8 +86,8 @@ public class ProfileData : MonoBehaviour
         ApplyProfile(index);
 
         // Save selected index
-        PlayerPrefs.SetInt("Profile", index);
-        PlayerPrefs.Save();
+        SaveService.Avatar = index;
+        SaveService.Save();
 
         // Activate selector for the selected button, deactivate all others
         for (int i = 0; i < profileButtons.Length; i++)
@@ -104,8 +104,8 @@ public class ProfileData : MonoBehaviour
         ApplyCountry(index);
 
         // Save selected index
-        PlayerPrefs.SetInt("Country", index);
-        PlayerPrefs.Save();
+        SaveService.Country = index;
+        SaveService.Save();
 
         // Activate selector for the selected button, deactivate all others
         for (int i = 0; i < countryButtons.Length; i++)

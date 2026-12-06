@@ -185,16 +185,16 @@ public class GameManager : MonoBehaviour
     public void LevelComplete()
     {
         StartCoroutine(End(LevelCompletePanal));
-        PlayerPrefs.SetInt("levels" + MainMenu.level, 2);
+        SaveService.SetLevelState(MainMenu.level, SaveService.LevelCompleted);
         int levelPoints = 800;
-        PlayerPrefs.SetInt("TotalCash", PlayerPrefs.GetInt("TotalCash") + levelPoints);
+        SaveService.Coins = SaveService.Coins + levelPoints;
         UpdateCashUI();
         if (AdsManager.instance != null) AdsManager.instance.showAdMobRectangleBannerBottomLeft();
         if (AdsManager.instance != null) AdsManager.instance.ShowInterstitial();
     }
     public void UpdateCashUI()
     {
-        int totalCash = PlayerPrefs.GetInt("TotalCash", 0);
+        int totalCash = SaveService.Coins;
 
         for (int i = 0; i < Totalcash.Length; i++)
         {
