@@ -29,8 +29,6 @@ public static class OrganizeProject
         EnsureFolder(Root);
         EnsureFolder(Root + "/Scripts");
 
-        AssetDatabase.StartAssetEditing();
-        try
         {
             foreach (var kv in Groups)
             {
@@ -48,7 +46,6 @@ public static class OrganizeProject
                 Move(p, Root + "/Editor/" + System.IO.Path.GetFileName(p), ref moved, ref skipped);
             }
         }
-        finally { AssetDatabase.StopAssetEditing(); }
 
         AssetDatabase.SaveAssets();
         AssetDatabase.Refresh();
@@ -65,7 +62,7 @@ public static class OrganizeProject
 
     static void Move(string from, string to, ref int moved, ref int skipped)
     {
-        if (AssetDatabase.LoadAssetAtPath<Object>(from) == null) { skipped++; return; }
+        if (!System.IO.File.Exists(from)) { skipped++; Debug.LogWarning("[Organize] missing: " + from); return; }
         string err = AssetDatabase.MoveAsset(from, to);
         if (string.IsNullOrEmpty(err)) moved++;
         else { skipped++; Debug.LogWarning("[Organize] " + from + " -> " + err); }
