@@ -1,0 +1,542 @@
+== LEVEL 0: Lvl0  children=10  meshes=375  tris=156930
+   - StartTimelineLvl_0 (inactive)  prefab=(scene object)
+   - TrainLvl0 (inactive)  prefab=Assets/NewAssets/TrainLvl0.prefab
+   - PlatformWagon_Red_13_4_BlueContainer  prefab=Assets/WSM Game Studio/Train Controller_v3/Prefabs/PlatformWagon_Red_13_4_BlueContainer.prefab
+   - PlatformWagon_Red_13_4_BlueContainer (1)  prefab=Assets/WSM Game Studio/Train Controller_v3/Prefabs/PlatformWagon_Red_13_4_BlueContainer.prefab
+   - Controller  prefab=(scene object)
+   - TutorialTrigger  prefab=(scene object)
+   - LevelComplete  prefab=(scene object)
+   - Elephant  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (1)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Image (2)  prefab=(scene object)
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat PlatformWagon_Black_13_4  [Standard | 13_4_PlatformWagon_Color_Black 512x512]
+   mat Container_Blue_12_19  [Standard | 12_19_Container_Color_Blue 512x512]
+   mat Container_Green_12_19  [Standard | 12_19_Container_Color_Green 512x512]
+   mat PlatformWagon_Red_13_4  [Standard | 13_4_PlatformWagon_Color_Red 512x512]
+   mat Character_Diffuse (4)hhh  [Standard | Character_Diffuse (4)hhh 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat Rails  [Standard | Rails_Base_Color 512x512]
+   mat Default-Material  [Standard | -]
+   mat T_Elephant_BaseColor  [Standard | T_Elephant_BaseColor 512x512]
+
+== LEVEL 1: Lvl1  children=15  meshes=1000  tris=340874
+   - LOD  prefab=(scene object)
+   - StartTimelinelvl1 (inactive)  prefab=(scene object)
+   - AIRailroadBuilderlvl1  prefab=(scene object)
+   - Triggers  prefab=(scene object)
+   - TrainLvl1 (inactive)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - AITrain  (inactive)  prefab=Assets/NewAssets/AITrain .prefab
+   - Waypoints  prefab=(scene object)
+   - Lvl1Passenger  prefab=(scene object)
+   - Characters  prefab=(scene object)
+   - New Game Object  prefab=(scene object)
+   - shlak_b (2)  prefab=Assets/NewAssets/Barrier/source/shlak_b.fbx
+   - Elephant (3)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (4)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (2)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (5)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   mat Train_MainTex  [Standard | Train_MainTex 512x512]
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (4)hhh  [Standard | Character_Diffuse (4)hhh 512x512]
+   mat Stopblock_01  [Standard | Stopblock_01_Base_Color 512x512]
+   mat Default-Material  [Standard | -]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat PlatformWagon_Black_13_4  [Standard | 13_4_PlatformWagon_Color_Black 512x512]
+   mat Container_Blue_12_19  [Standard | 12_19_Container_Color_Blue 512x512]
+   mat Container_Green_12_19  [Standard | 12_19_Container_Color_Green 512x512]
+   mat PlatformWagon_Red_13_4  [Standard | 13_4_PlatformWagon_Color_Red 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 17  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 5  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 23  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 20  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 2  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 9  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 18  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse  [Standard | Character_Diffuse 512x512]
+   mat Rails  [Standard | Rails_Base_Color 512x512]
+   mat shlakbaum_textrure  [Standard | shlakbaum_textrure 512x512]
+   mat T_Elephant_BaseColor  [Standard | T_Elephant_BaseColor 512x512]
+
+== LEVEL 2: Lvl2  children=23  meshes=1069  tris=496000
+   - Elephant (7)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (8)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (6)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (9)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Standard Racing Car (1)  prefab=Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+   - Police Monster Truck (1)  prefab=Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+   - Elephant (6)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (7)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Character 4 (Missing Prefab with guid: bece342d2482396419c4ddd3eaaaf1eb)  prefab=(scene object)
+   - Character 9 (Missing Prefab with guid: 52d0e0888c86a14439b58052e52a74aa)  prefab=(scene object)
+   - Waypoint  prefab=(scene object)
+   - Waypoint (1)  prefab=(scene object)
+   - shlak_b (1)  prefab=Assets/NewAssets/Barrier/source/shlak_b.fbx
+   - StartTimelinelvl1 (inactive)  prefab=(scene object)
+   - Triggers  prefab=(scene object)
+   - Lvl2Passenger  prefab=(scene object)
+   - Characters  prefab=(scene object)
+   - AiRailroadBuilder  prefab=(scene object)
+   - RailroadBuilder  prefab=(scene object)
+   - AITrain   (inactive)  prefab=Assets/NewAssets/AITrain  .prefab
+   - TrainLvl2 (inactive)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - LOD (1)  prefab=(scene object)
+   - New Game Object  prefab=(scene object)
+   mat T_Elephant_BaseColor  [Standard | T_Elephant_BaseColor 512x512]
+   mat White1  [Standard | -]
+   mat Second_Body_Color  [Standard | -]
+   mat Front_Lights_Color  [Standard | -]
+   mat Windows_Color  [Standard | -]
+   mat Third_Cody_Color  [Standard | -]
+   mat Back_Light_Color  [Standard | -]
+   mat Pink_Body_Color  [Standard | -]
+   mat lambert29  [Standard | -]
+   mat lambert30  [Standard | -]
+   mat Red_Color  [Standard | -]
+   mat Wheel_White  [Standard | -]
+   mat Wheel_Gray  [Standard | -]
+   mat Wheel_Black  [Standard | -]
+   mat Police_Black  [Standard | -]
+   mat Police_Lights_White  [Standard | -]
+   mat Police_Light_Red  [Standard | -]
+   mat Police_Light_blue  [Standard | -]
+   mat Police_Truck_Color  [Standard | -]
+   mat Gray  [Standard | -]
+   mat Gray1  [Standard | -]
+   mat shlakbaum_textrure  [Standard | shlakbaum_textrure 512x512]
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (4)hhh  [Standard | Character_Diffuse (4)hhh 512x512]
+   mat Default-Material  [Standard | -]
+   mat Character_Diffuse (1) 17  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 5  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 23  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 20  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 2  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 9  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 18  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse  [Standard | Character_Diffuse 512x512]
+   mat Rails  [Standard | Rails_Base_Color 512x512]
+   mat Locomotive_01_Blue_Black  [Standard | Locomotive_01_Color_03 512x512]
+   mat PlatformWagon_Black_13_4  [Standard | 13_4_PlatformWagon_Color_Black 512x512]
+   mat Container_Blue_12_19  [Standard | 12_19_Container_Color_Blue 512x512]
+   mat Container_Green_12_19  [Standard | 12_19_Container_Color_Green 512x512]
+   mat PlatformWagon_Red_13_4  [Standard | 13_4_PlatformWagon_Color_Red 512x512]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+   mat Train_MainTex  [Standard | Train_MainTex 512x512]
+
+== LEVEL 3: Lvl3  children=15  meshes=1035  tris=587212
+   - Elephant (2)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (3)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Lvl3Passenger  prefab=(scene object)
+   - StartTimelinelvl3 (inactive)  prefab=(scene object)
+   - Triggers  prefab=(scene object)
+   - Characters  prefab=(scene object)
+   - Assets  prefab=(scene object)
+   - RailroadBuilderLvl3  prefab=(scene object)
+   - Waypoints  prefab=(scene object)
+   - DummyCars  prefab=(scene object)
+   - TrainLvl2 (inactive)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - Characters (1)  prefab=(scene object)
+   - Characters (2)  prefab=(scene object)
+   - Characters (3)  prefab=(scene object)
+   - shlak_b  prefab=Assets/NewAssets/Barrier/source/shlak_b.fbx
+   mat T_Elephant_BaseColor  [Standard | T_Elephant_BaseColor 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 17  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 5  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (4)hhh  [Standard | Character_Diffuse (4)hhh 512x512]
+   mat Default-Material  [Standard | -]
+   mat Character_Diffuse (1) 23  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 20  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 2  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 9  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 18  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse  [Standard | Character_Diffuse 512x512]
+   mat Train_MainTex  [Standard | Train_MainTex 512x512]
+   mat Rails  [Standard | Rails_Base_Color 512x512]
+   mat Second_Body_Color  [Standard | -]
+   mat Poice_Blue  [Standard | -]
+   mat PoliceWhite  [Standard | -]
+   mat White1  [Standard | -]
+   mat Police_Light_Black  [Standard | -]
+   mat Police_Light_Red  [Standard | -]
+   mat Police_Light_blue  [Standard | -]
+   mat Front_Lights_Color  [Standard | -]
+   mat Windows_Color  [Standard | -]
+   mat Third_Cody_Color  [Standard | -]
+   mat Back_Light_Color  [Standard | -]
+   mat Red_Color  [Standard | -]
+   mat Wheel_White  [Standard | -]
+   mat Wheel_Gray  [Standard | -]
+   mat Wheel_Black  [Standard | -]
+   mat Pink_Body_Color  [Standard | -]
+   mat Body_Color_Green  [Standard | -]
+   mat Black1  [Standard | -]
+   mat Police_Black  [Standard | -]
+   mat Police_Lights_White  [Standard | -]
+   mat Police_White  [Standard | -]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat shlakbaum_textrure  [Standard | shlakbaum_textrure 512x512]
+
+== LEVEL 4: Lvl4  children=15  meshes=1160  tris=468342
+   - StartTimelinelvl4 (inactive)  prefab=(scene object)
+   - Triggers  prefab=(scene object)
+   - Characters  prefab=(scene object)
+   - Assets  prefab=(scene object)
+   - Waypoints  prefab=(scene object)
+   - Characters (1)  prefab=(scene object)
+   - Characters (2)  prefab=(scene object)
+   - Characters (3)  prefab=(scene object)
+   - Rails  prefab=(scene object)
+   - TrainLvl4 (inactive)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - AITrain   (inactive)  prefab=Assets/NewAssets/AITrain  .prefab
+   - Police Monster Truck  prefab=Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+   - Standard Racing Car  prefab=Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+   - Elephant (4)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   - Elephant (5)  prefab=Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Elephant.FBX
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (4)hhh  [Standard | Character_Diffuse (4)hhh 512x512]
+   mat Default-Material  [Standard | -]
+   mat Character_Diffuse (1) 23  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 20  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse (1) 5  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 2  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 9  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 18  [Standard | Character_Diffuse 512x512]
+   mat Character_Diffuse  [Standard | Character_Diffuse 512x512]
+   mat Train_MainTex  [Standard | Train_MainTex 512x512]
+   mat Locomotive_01_Blue_Black  [Standard | Locomotive_01_Color_03 512x512]
+   mat Rails  [Standard | Rails_Base_Color 512x512]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+   mat PlatformWagon_Black_13_4  [Standard | 13_4_PlatformWagon_Color_Black 512x512]
+   mat Container_Blue_12_19  [Standard | 12_19_Container_Color_Blue 512x512]
+   mat Container_Green_12_19  [Standard | 12_19_Container_Color_Green 512x512]
+   mat PlatformWagon_Red_13_4  [Standard | 13_4_PlatformWagon_Color_Red 512x512]
+   mat Police_Black  [Standard | -]
+   mat Second_Body_Color  [Standard | -]
+   mat White1  [Standard | -]
+   mat Police_Lights_White  [Standard | -]
+   mat Police_Light_Red  [Standard | -]
+   mat Police_Light_blue  [Standard | -]
+   mat Front_Lights_Color  [Standard | -]
+   mat Windows_Color  [Standard | -]
+   mat Third_Cody_Color  [Standard | -]
+   mat Back_Light_Color  [Standard | -]
+   mat Police_Truck_Color  [Standard | -]
+   mat Gray  [Standard | -]
+   mat Gray1  [Standard | -]
+   mat Wheel_Gray  [Standard | -]
+   mat Wheel_Black  [Standard | -]
+   mat Pink_Body_Color  [Standard | -]
+   mat lambert29  [Standard | -]
+   mat lambert30  [Standard | -]
+   mat Red_Color  [Standard | -]
+   mat Wheel_White  [Standard | -]
+   mat T_Elephant_BaseColor  [Standard | T_Elephant_BaseColor 512x512]
+
+== TRAIN 0: TrainLvl0  children=2  meshes=101  tris=43516
+   - Cameras  prefab=Assets/NewAssets/TrainLvl0.prefab
+   - s_Locomotive_01_Blue  prefab=Assets/NewAssets/TrainLvl0.prefab
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+
+== TRAIN 1: TrainLvl1  children=9  meshes=743  tris=213464
+   - s_Locomotive_01_Blue  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - s_PlatformWagon_Black_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - s_PlatformWagon_Black_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - s_PlatformWagon_Red_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - s_PlatformWagon_Red_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - s_PlatformWagon_Black_13_4 (1)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - s_PlatformWagon_Black_13_4_RedContainer (1)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - EndCamLvl1 (inactive)  prefab=Assets/NewAssets/TrainLvl1.prefab
+   - Cameras  prefab=Assets/NewAssets/TrainLvl1.prefab
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+
+== TRAIN 2: TrainLvl2  children=9  meshes=743  tris=213464
+   - s_Locomotive_01_Blue  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Red_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Red_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4 (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_RedContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - EndCamLvl1 (inactive)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - Cameras  prefab=Assets/NewAssets/TrainLvl2.prefab
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+
+== TRAIN 3: TrainLvl2  children=9  meshes=743  tris=213464
+   - s_Locomotive_01_Blue  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Red_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Red_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4 (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_RedContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - EndCamLvl1 (inactive)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - Cameras  prefab=Assets/NewAssets/TrainLvl2.prefab
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+
+== TRAIN 4: TrainLvl4  children=9  meshes=743  tris=213464
+   - s_Locomotive_01_Blue  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Red_13_4_BlueContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Red_13_4_GreenContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4 (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - s_PlatformWagon_Black_13_4_RedContainer (1)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - EndCamLvl1 (inactive)  prefab=Assets/NewAssets/TrainLvl2.prefab
+   - Cameras  prefab=Assets/NewAssets/TrainLvl2.prefab
+   mat Locomotive_01_Blue  [Standard | Locomotive_01_Color_04_1 2048x2048]
+   mat Locomotive_01_Base  [Standard | Locomotive_01_Base_Color_1 1024x1024]
+   mat Locomotive_01_Windows  [Standard | Locomotive_01_Windows_Base_Color 512x512]
+   mat Locomotive_01_Details  [Standard | Locomotive_01_Details_Base_Color 512x512]
+   mat Monitors_01  [Standard | Monitors_01_Base_Color 512x512]
+   mat Controls_01  [Standard | Controls_01_Base_Color_Black 512x512]
+   mat Controls_01_Red  [Standard | Controls_01_Base_Color_Red 512x512]
+   mat Controls_01_Blue  [Standard | Controls_01_Base_Color_Blue 512x512]
+   mat Chair_01  [Standard | Chair_01_Base_Color 512x512]
+   mat Locomotive_01_Interior  [Standard | Locomotive_01_Interior_Base_Color 512x512]
+   mat TrainWheels  [Standard | TrainWheels_Base_Color 512x512]
+   mat Train .1  [Standard | Locomotive_01_Color_04_3 1024x1024]
+   mat Train .2  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024]
+   mat Train .3  [Standard | Locomotive_01_Color_04_2 2048x2048]
+   mat CouplesBumpers_01  [Standard | CouplesBumpers_01_Base_Color 512x512]
+   mat SmokeLight  [Particles/Standard Surface | SmokePuff 512x512]
+   mat ElectricalSparks  [Standard (Specular setup) | SparkParticle 256x256]
+   mat Character_Diffuse (1) 1  [Standard | Character_Diffuse (1) 512x512]
+   mat Character_Diffuse (1) 16  [Standard | Character_Diffuse 512x512]
+   mat ParticleSystem_Additive_Emission  [Standard | Default-Particle 64x64]
+   mat ParticleSystem_Additive_Emission_Fire  [Particles/Standard Unlit | -]
+   mat TrainMetro_London_Cabin_D  [Standard | TrainMetro_London_Cabin_D 512x512]
+   mat TrainMetro_London_Glass_D  [Standard | TrainMetro_London_Glass_D 512x512]
+   mat TrainMetro_London_Exterior_D  [Standard | TrainMetro_London_Exterior_D 512x512]
+   mat 01 - Default  [Standard | -]
+   mat TrainMetro_London_Interior_D  [Standard | TrainMetro_London_Interior_D 512x512]
+   mat Character_Diffuse (1)  [Standard | Character_Diffuse (1) 512x512]
+
+== PASSENGERS L1 (4)
+   M_0115 Final  prefab=(scene object)  mats=Character_Diffuse (1)
+   F_0163 Final  prefab=(scene object)  mats=Character_Diffuse (1) 5
+   M_0032 Final  prefab=(scene object)  mats=Character_Diffuse (1) 1
+   Character 3  prefab=(scene object)  mats=Character_Diffuse (1) 16
+
+== PASSENGERS L2 (3)
+   M_0115 Final  prefab=Assets/NewAssets/TrainLvl2.prefab  mats=Character_Diffuse (1)
+   M_0032 Final  prefab=Assets/NewAssets/TrainLvl2.prefab  mats=Character_Diffuse (1) 1
+   Character 3  prefab=Assets/NewAssets/TrainLvl2.prefab  mats=Character_Diffuse (1) 16
+
+== PASSENGERS L3 (3)
+   M_0115 Final  prefab=(scene object)  mats=Character_Diffuse (1)
+   Character 5  prefab=(scene object)  mats=Character_Diffuse (1) 17
+   F_0163 Final  prefab=(scene object)  mats=Character_Diffuse (1) 5
+
+== PASSENGERS L4 (3)
+   Character 3  prefab=Assets/NewAssets/TrainLvl2.prefab  mats=Character_Diffuse (1) 16
+   M_0032 Final  prefab=Assets/NewAssets/TrainLvl2.prefab  mats=Character_Diffuse (1) 1
+   M_0115 Final  prefab=Assets/NewAssets/TrainLvl2.prefab  mats=Character_Diffuse (1)
+
