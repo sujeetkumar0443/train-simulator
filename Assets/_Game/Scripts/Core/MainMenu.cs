@@ -14,7 +14,6 @@ public class MainMenu : MonoBehaviour
     public Button back;
     public static MainMenu Instance;
     public GameObject Prefpanels;
-    private const string HasShownPanelsKey = "HasShownPanels";
     private void Update()
     {
         UpdateCashUI();
@@ -76,7 +75,8 @@ public class MainMenu : MonoBehaviour
         }
 
         StartCoroutine(Loading());
-        AdsManager.instance.hideAdmobBottomLeftBanner();
+        if (AdsManager.instance != null)
+            AdsManager.instance.hideAdmobBottomLeftBanner();
     }
     public void MarkPanelsAsShown()
     {
@@ -225,7 +225,8 @@ public class MainMenu : MonoBehaviour
     }
     public void rewarded()
     {
-        AdsManager.instance.ShowRewardedVideo();
+        if (AdsManager.instance != null)
+            AdsManager.instance.ShowRewardedVideo();
     }
 }
 

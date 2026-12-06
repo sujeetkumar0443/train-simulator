@@ -14756,7 +14756,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 52
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -120177,7 +120177,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 62
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -140568,7 +140568,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 62
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -217066,6 +217066,9 @@ GameObject:
   m_Component:
   - component: {fileID: 682195056}
   - component: {fileID: 682195057}
+  - component: {fileID: 682195060}
+  - component: {fileID: 682195059}
+  - component: {fileID: 682195058}
   m_Layer: 0
   m_Name: GameplayManager
   m_TagString: Untagged
@@ -217183,6 +217186,114 @@ MonoBehaviour:
   - {fileID: 1250330625}
   horn: {fileID: 905756519}
   skip: {fileID: 24109342}
+  passengers: {fileID: 682195060}
+  intro: {fileID: 682195059}
+  results: {fileID: 682195058}
+--- !u!114 &682195058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682195055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c3de1c52909d2b4d9a1136c5c00380f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelResult
+  Blackpanal: {fileID: 1090450927}
+  Canvas: {fileID: 396913701}
+  Singnals: {fileID: 49826924}
+  Loading: {fileID: 1526690899}
+  LevelCompletePanal: {fileID: 606241022}
+  LevelFailedPanal: {fileID: 1128305450}
+  Totalcash:
+  - {fileID: 2111735566}
+  - {fileID: 1941869534}
+--- !u!114 &682195059
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682195055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 410c772a2d1089b4e93fb3b0b0ec948f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TutorialFlow
+  Blackpanal: {fileID: 1090450927}
+  Canvas: {fileID: 396913701}
+  Trains:
+  - {fileID: 7958229831330960193}
+  - {fileID: 1894706958714869801}
+  - {fileID: 4928992911798868108}
+  - {fileID: 296664885}
+  - {fileID: 252088667}
+  Tutorial:
+  - {fileID: 152169043}
+  - {fileID: 1971676032}
+  - {fileID: 295105300}
+  - {fileID: 111215102}
+  - {fileID: 1130190863}
+  - {fileID: 1040978083}
+  ControlBtns:
+  - {fileID: 329373830}
+  - {fileID: 1023934188}
+  - {fileID: 660923036}
+  - {fileID: 1661228413}
+  - {fileID: 864887337}
+  StartTimelines:
+  - {fileID: 294417092}
+  - {fileID: 1829432392}
+  - {fileID: 298576319}
+  - {fileID: 1230662526}
+  - {fileID: 359739101}
+  skip: {fileID: 24109342}
+--- !u!114 &682195060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 682195055}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a338e28c5244277408ac2e3500221034, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LevelPassengers
+  doorsound: {fileID: 1166217700}
+  Trains:
+  - {fileID: 7958229831330960193}
+  - {fileID: 1894706958714869801}
+  - {fileID: 4928992911798868108}
+  - {fileID: 296664885}
+  - {fileID: 252088667}
+  finishButton: {fileID: 864887337}
+  Lvl1Passengers:
+  - {fileID: 3136202633453157153}
+  - {fileID: 7014653508076433379}
+  - {fileID: 2388328483125687679}
+  - {fileID: 6221039758820207436}
+  Lvl2Passengers:
+  - {fileID: 1891168468}
+  - {fileID: 665222831}
+  - {fileID: 806958602}
+  Lvl3Passengers:
+  - {fileID: 1380322706}
+  - {fileID: 1506401321}
+  - {fileID: 882786301}
+  Lvl4Passengers:
+  - {fileID: 353406534}
+  - {fileID: 957928870}
+  - {fileID: 641101205}
+  Right:
+  - {fileID: 2051129949}
+  - {fileID: 895718925}
+  - {fileID: 804243656}
+  Left:
+  - {fileID: 520638681}
+  - {fileID: 918641424}
 --- !u!1 &682404489
 GameObject:
   m_ObjectHideFlags: 0
@@ -390622,7 +390733,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 62
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -522360,7 +522471,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 46
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
@@ -606886,7 +606997,7 @@ MonoBehaviour:
     m_FontStyle: 0
     m_BestFit: 0
     m_MinSize: 10
-    m_MaxSize: 40
+    m_MaxSize: 52
     m_Alignment: 4
     m_AlignByGeometry: 0
     m_RichText: 1
