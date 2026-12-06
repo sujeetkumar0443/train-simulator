@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &480851075208780580
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 296.3862
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -831.30304
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -4566578787428105816, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 298758859509085220, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_Name
+      value: Christmas Light Deer
+      objectReference: {fileID: 0}
+    - target: {fileID: 2028996751361779941, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 10ab54c351713e74abf907dafcdbd01d, type: 2}
+    - target: {fileID: 5600264310571881153, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}
+      propertyPath: m_Materials.Array.data[0]
+      value: 
+      objectReference: {fileID: 2100000, guid: 547feea2d874e8642a7fd21547bb5727, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: baa9716989cfcce4d8239ef9cd124723, type: 3}

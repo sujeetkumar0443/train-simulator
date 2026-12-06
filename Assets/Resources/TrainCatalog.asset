@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0971d2a519b21e94598a3b8d40ee8ffa, type: 3}
+  m_Name: TrainCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::TrainCatalog
+  defaultBody: {fileID: 2100000, guid: 2fd10cf24d843494fad583fc01526999, type: 2}
+  trains:
+  - name: CITY SHUTTLE
+    price: 0
+    paint: {fileID: 2100000, guid: fa4b65168252e094c8200c025785083e, type: 2}
+    topSpeed: 60
+    accelRate: 4
+    brakeRate: 5
+    horsepower: 900
+    prefab: {fileID: 0}
+  - name: METRO RUNNER
+    price: 2000
+    paint: {fileID: 2100000, guid: 0b6aaae383730d248a00c945a1e3bb68, type: 2}
+    topSpeed: 70
+    accelRate: 5
+    brakeRate: 5.5
+    horsepower: 1200
+    prefab: {fileID: 0}
+  - name: INTERCITY
+    price: 2800
+    paint: {fileID: 2100000, guid: 06b09d197060afb49a43821e8680d25b, type: 2}
+    topSpeed: 80
+    accelRate: 6
+    brakeRate: 6.5
+    horsepower: 1600
+    prefab: {fileID: 0}
+  - name: EXPRESS
+    price: 3500
+    paint: {fileID: 2100000, guid: b17bd10560d143c459fc7db0d2cc4322, type: 2}
+    topSpeed: 90
+    accelRate: 7
+    brakeRate: 7.5
+    horsepower: 2100
+    prefab: {fileID: 0}
+  - name: EP-20
+    price: 4500
+    paint: {fileID: 0}
+    topSpeed: 100
+    accelRate: 7
+    brakeRate: 7.5
+    horsepower: 2400
+    prefab: {fileID: 7678868783455827121, guid: 37ce047e1317dad4e8f00222a9f98c17, type: 3}
