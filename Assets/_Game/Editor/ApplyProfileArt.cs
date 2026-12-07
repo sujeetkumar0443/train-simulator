@@ -9,6 +9,35 @@ public static class ApplyProfileArt
     const string Dir = "Assets/_Game/UI/Profile/";
     static readonly string[] Flags = { "flag_0_usa", "flag_1_uk", "flag_2_canada", "flag_3_australia", "flag_4_germany", "flag_5_france", "flag_6_italy", "flag_7_japan" };
 
+    [MenuItem("Tools/Profile/Apply New Avatars")]
+    static void ApplyAvatars()
+    {
+        var sprites = new Sprite[8];
+        for (int i = 0; i < 8; i++)
+        {
+            string path = Dir + "avatar_" + i + ".png";
+            var ti = AssetImporter.GetAtPath(path) as TextureImporter;
+            if (ti == null) { Debug.LogError("Missing " + path); return; }
+            ti.textureType = TextureImporterType.Sprite; ti.spriteImportMode = SpriteImportMode.Single;
+            ti.alphaIsTransparency = true; ti.mipmapEnabled = false; ti.maxTextureSize = 512; ti.SaveAndReimport();
+            sprites[i] = AssetDatabase.LoadAssetAtPath<Sprite>(path);
+        }
+        if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
+        ProfileData pd = null;
+        foreach (var bs in EditorBuildSettings.scenes)
+        {
+            if (string.IsNullOrEmpty(bs.path)) continue;
+            EditorSceneManager.OpenScene(bs.path);
+            pd = Object.FindFirstObjectByType<ProfileData>(FindObjectsInactive.Include);
+            if (pd != null) break;
+        }
+        if (pd == null) { Debug.LogError("ProfileData not found in any build scene"); return; }
+        int set = Apply(pd.profileButtons, sprites) + Apply(pd.Profile_Pic, sprites) + Apply(pd.Profile_Pic2, sprites);
+        EditorSceneManager.MarkSceneDirty(pd.gameObject.scene);
+        EditorSceneManager.SaveScene(pd.gameObject.scene);
+        Debug.Log($"[Profile] avatars updated on {set} images.");
+    }
+
     [MenuItem("Tools/Profile/Apply New Flags")]
     static void ApplyFlags()
     {
