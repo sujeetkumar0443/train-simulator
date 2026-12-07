@@ -21,6 +21,23 @@ public static class BuildThemes
         stall = new Color(0.45f, 0.62f, 0.78f), building = new Color(0.80f, 0.86f, 0.95f),
         container = new Color(0.70f, 0.75f, 0.85f), loco = "Loco_white.png" });
 
+    [MenuItem("Tools/Themes/Build Level 2 (Modern City)")] static void L2() => Build(2, new Cfg {
+        floor = new Color(0.78f, 0.80f, 0.84f), pavement = new Color(0.64f, 0.67f, 0.72f),
+        stall = new Color(0.40f, 0.52f, 0.72f), building = new Color(0.88f, 0.90f, 0.96f),
+        container = new Color(0.60f, 0.66f, 0.80f), loco = "Loco_navy.png" });
+
+    [MenuItem("Tools/Themes/Build Level 3 (Modern City)")] static void L3() => Build(3, new Cfg {
+        floor = new Color(0.86f, 0.82f, 0.80f), pavement = new Color(0.72f, 0.67f, 0.65f),
+        stall = new Color(0.75f, 0.50f, 0.50f), building = new Color(1f, 0.92f, 0.88f),
+        container = new Color(0.78f, 0.70f, 0.68f), loco = "Loco_red.png" });
+
+    [MenuItem("Tools/Themes/Build Level 4 (Modern City)")] static void L4() => Build(4, new Cfg {
+        floor = new Color(0.60f, 0.64f, 0.72f), pavement = new Color(0.48f, 0.52f, 0.60f),
+        stall = new Color(0.35f, 0.45f, 0.65f), building = new Color(0.68f, 0.74f, 0.88f),
+        container = new Color(0.55f, 0.60f, 0.72f), loco = "Loco_white.png" });
+
+    [MenuItem("Tools/Themes/Build Levels 2-4")] static void L234() { L2(); L3(); L4(); }
+
     static void Build(int level, Cfg c)
     {
         string root = $"Assets/_Game/Themes/L{level}";
