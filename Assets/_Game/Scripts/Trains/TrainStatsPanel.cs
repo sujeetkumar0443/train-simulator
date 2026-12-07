@@ -20,7 +20,12 @@ public class TrainStatsPanel : MonoBehaviour
     int shown = -1;
     float[] target = new float[4];
 
-    void OnEnable() { shown = -1; for (int i = 0; i < fills.Length; i++) if (fills[i] != null) fills[i].fillAmount = 0; }
+    void OnEnable()
+    {
+        shown = -1; for (int i = 0; i < fills.Length; i++) if (fills[i] != null) fills[i].fillAmount = 0;
+        var vs = FindFirstObjectByType<VehicleSelection>();
+        if (vs != null) vs.ReplayDriveIn();   // replay the train drive-in whenever the Garage opens
+    }
 
     void Update()
     {

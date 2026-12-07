@@ -13,6 +13,7 @@ public class VehicleSelection : MonoBehaviour
     public GameObject[] sidebar;
     public GameObject notEnoughMsg;   // optional "not enough coins" toast
     int index = 0;
+    GarageStage stage;
     void Start()
     {
 
@@ -21,7 +22,28 @@ public class VehicleSelection : MonoBehaviour
         SaveService.UnlockTrain(0);
         totalCoins.text = SaveService.Coins.ToString();
         _index = Mathf.Clamp(SaveService.SelectedTrain, 0, Vehicle.Length - 1);
+        stage = GetComponent<GarageStage>();
+        if (stage == null) stage = gameObject.AddComponent<GarageStage>();
+        StripPathTweens();
         SetVehicle();
+    }
+
+    // called by the Garage UI each time it opens (TrainStatsPanel.OnEnable)
+    public void ReplayDriveIn()
+    {
+        if (stage != null && Vehicle != null && _index >= 0 && _index < Vehicle.Length && Vehicle[_index] != null)
+            stage.Show(Vehicle[_index]);
+    }
+
+    // the old per-train DOTween move is replaced by GarageStage
+    void StripPathTweens()
+    {
+        foreach (var v in Vehicle)
+        {
+            if (v == null) continue;
+            foreach (var mb in v.GetComponents<MonoBehaviour>())
+                if (mb != null && (mb.GetType().Name == "DOTweenAnimation" || mb.GetType().Name == "DOTweenPath")) Destroy(mb);
+        }
     }
     public void Left()
     {
@@ -117,7 +139,11 @@ public class VehicleSelection : MonoBehaviour
         }
         totalCoins.text = SaveService.Coins.ToString();
         DisableAllVehicles();
-        if (Vehicle.Length > 0 && Vehicle[_index] != null) Vehicle[_index].SetActive(true);
+        if (Vehicle.Length > 0 && Vehicle[_index] != null)
+        {
+            Vehicle[_index].SetActive(true);
+            if (stage != null) stage.Show(Vehicle[_index]);
+        }
         if (BtnLeft != null) BtnLeft.SetActive(_index > 0);
         if (BtnRight != null) BtnRight.SetActive(_index < Vehicle.Length - 1);
         SetSidebar();

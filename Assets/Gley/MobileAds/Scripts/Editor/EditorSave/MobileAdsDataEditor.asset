@@ -27,23 +27,23 @@ MonoBehaviour:
     - platform: 0
       enabled: 1
       appId:
-        id: ca-app-pub-1658559695965255~9750937245
+        id: ca-app-pub-3940256099942544~3347511713
         displayName: App ID
         required: 1
       idBanner:
-        id: 'ca-app-pub-3940256099942544/6300978111 '
+        id: ca-app-pub-3940256099942544/6300978111
         displayName: Banner ID
         required: 1
       idMRec:
-        id: 'ca-app-pub-3940256099942544/6300978111 '
+        id: ca-app-pub-3940256099942544/6300978111
         displayName: MRec ID
         required: 1
       idInterstitial:
-        id: ca-app-pub-1658559695965255/3551009334
+        id: ca-app-pub-3940256099942544/1033173712
         displayName: Interstitial ID
         required: 1
       idRewarded:
-        id: ca-app-pub-1658559695965255/4498610568
+        id: ca-app-pub-3940256099942544/5224354917
         displayName: Rewarded Video ID
         required: 1
       idRewardedInterstitial:

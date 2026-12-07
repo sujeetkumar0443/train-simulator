@@ -46,11 +46,3 @@ MonoBehaviour:
     brakeRate: 7.5
     horsepower: 2100
     prefab: {fileID: 0}
-  - name: EP-20
-    price: 4500
-    paint: {fileID: 0}
-    topSpeed: 100
-    accelRate: 7
-    brakeRate: 7.5
-    horsepower: 2400
-    prefab: {fileID: 7678868783455827121, guid: 37ce047e1317dad4e8f00222a9f98c17, type: 3}
