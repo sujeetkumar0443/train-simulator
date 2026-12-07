@@ -1,0 +1,621 @@
+Controls_01  x945  [Standard | Controls_01_Base_Color_Black 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Controls_01.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+bench tax  x804  [Standard | bench tax 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/bench tax.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bench
+Controls_01_Red  x770  [Standard | Controls_01_Base_Color_Red 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Controls_01_Red.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+Controls_01_Blue  x700  [Standard | Controls_01_Base_Color_Blue 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Controls_01_Blue.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+TrainWheels  x648  [Standard | TrainWheels_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/TrainWheels.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+CouplesBumpers_01  x366  [Standard | CouplesBumpers_01_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/CouplesBumpers_01.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+TrainMetro_London_Exterior_D  x312  [Standard | TrainMetro_London_Exterior_D 512x512 | color FFFFFF]
+    asset: Assets/Materials/TrainMetro_London_Exterior_D.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_PlatformWagon_Black_13_4_BlueContainer (1)/Trine01/TrainMetro_London_Glavn_Door_Left___Z__1
+TrainMetro_London_Glass_D  x288  [Standard | TrainMetro_London_Glass_D 512x512 | color 1D1D1D]
+    asset: Assets/Materials/TrainMetro_London_Glass_D.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_PlatformWagon_Black_13_4_BlueContainer (1)/Trine01/TrainMetro_London_Glavn_Door_Left___Z__1
+COLORS new one  x266  [Standard | COLORS new one 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/COLORS new one.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box048
+Monitors_01  x210  [Standard | Monitors_01_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Monitors_01.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+ceilingfan1_BaseColor  x192  [Standard | ceilingfan1_BaseColor 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/ceilingfan1_BaseColor.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Cube_000_Cube_010
+lambert1  x191  [Standard | - | color 666666]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/lambert1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/fanBlades1
+Material__1595  x126  [Standard | - | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Material__1595.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box048
+Locomotive_01_Windows  x121  [Standard | Locomotive_01_Windows_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Locomotive_01/Materials/Locomotive_01_Windows.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+WoodPole_Base_Color  x94  [Standard | WoodPole_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/WoodPole_Base_Color.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object708
+ElectricalSparks  x92  [Standard (Specular setup) | SparkParticle 256x256 | color 000000]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Particles/Materials/ElectricalSparks.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+Locomotive_01_Base  x86  [Standard | Locomotive_01_Base_Color_1 1024x1024 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Locomotive_01/Materials/Locomotive_01_Base.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+fence png  x85  [Standard | fence png 256x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/fence png.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object151
+Q (2) 1  x78  [Standard | Q (2) 1 512x256 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Q (2) 1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/low050
+Locomotive_01_Details  x77  [Standard | Locomotive_01_Details_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Locomotive_01/Materials/Locomotive_01_Details.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+TexturesCom_FloorsRegular0299_1_seamless_S (1)  x73  [Standard | TexturesCom_FloorsRegular0299_1_seamless_S (1) 512x512 | color C8C1C1]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_FloorsRegular0299_1_seamless_S (1).mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_4
+Locomotive_01_Blue  x73  [Standard | Locomotive_01_Color_04_1 2048x2048 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Locomotive_01/Materials/Locomotive_01_Blue.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+Chair_01  x70  [Standard | Chair_01_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Furniture/Materials/Chair_01.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+TexturesCom_Rails0025_1_seamless_S  x60  [Standard | TexturesCom_Rails0025_1_seamless_S 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Rails0025_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object075
+2  x49  [Standard | 2 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/2.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object029
+village house pack  x48  [Standard | village house pack 512x512 | color E2E2E2]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/village house pack.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Colorful_Hut_Windws
+stall 1  x41  [Standard | stall 1 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/stall 1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/stall001
+TexturesCom_Pavement_ConcreteSquare2_512_albedo  x40  [Standard | TexturesCom_Pavement_ConcreteSquare2_512_albedo 512x512 | color A48484]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Pavement_ConcreteSquare2_512_albedo.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box249
+Gray1  x36  [Standard | - | color 5A5A5A]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Monster_Truck_chassis/pCube878
+elements  x35  [Standard | elements 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/elements.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/cubic_hut_small
+Locomotive_01_Interior  x35  [Standard | Locomotive_01_Interior_Base_Color 512x512 | color 7B7B7B]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Locomotive_01_Interior.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+3RD 6 BUILDINGS  x33  [Standard | 3RD 6 BUILDINGS 512x512 | color EEEEEE]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/3RD 6 BUILDINGS.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box359
+Default-Material  x33  [Standard | - | color FFFFFF]
+    asset: Resources/unity_builtin_extra
+    roots: Train Environment, Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Train Environment/okay set TRAIN ENV1/Box432
+stall 2  x32  [Standard | stall 2 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/stall 2.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/stall005
+T_Elephant_BaseColor  x32  [Standard | T_Elephant_BaseColor 512x512 | color B4B4B4]
+    asset: Assets/ANIMALS FULL PACK/AFRICAN ANIMALS PACK/ELEPHANT/FBX FILES/Materials/T_Elephant_BaseColor.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/Elephant/SK_Elephant_LOD0
+TexturesCom_Grass0169_1_seamless_S (1)  x31  [Standard | TexturesCom_Grass0169_1_seamless_S (1) 512x512 | color A2C894]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Grass0169_1_seamless_S (1).mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bfp
+Env_Props_Pack01  x28  [Standard | Env_Props_Pack01 512x512 | color CACACA]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Env_Props_Pack01.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Factory_Building
+SmokeLight  x26  [Particles/Standard Surface | SmokePuff 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Particles/Materials/SmokeLight.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_Locomotive_01_Blue
+ParticleSystem_Additive_Emission_Fire  x26  [Particles/Standard Unlit | - | color 221D1D]
+    asset: Assets/Fps/Materials/ParticleSystem_Additive_Emission_Fire.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_Locomotive_01_Blue/CollisionTimeline/Cam
+signal yard  x24  [Standard | signal yard 512x512 | color FDFDFD]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/signal yard.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/SIGNAL_YARD
+Windturbine  x24  [Standard | Windturbine 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Windturbine.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/GameObject/Windturbine_Blades
+Rails  x24  [Standard | Rails_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Railroad Builder/Models/Materials/Rails.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/Controller/New Game Object/lvl0_0/Mesh_LOD0
+TrainMetro_London_Cabin_D  x24  [Standard | TrainMetro_London_Cabin_D 512x512 | color FFFFFF]
+    asset: Assets/Materials/TrainMetro_London_Cabin_D.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_PlatformWagon_Black_13_4_BlueContainer (1)/Trine01/TrainMetro_London_Glavn_Cabin
+01 - Default  x24  [Standard | - | color 000000]
+    asset: Assets/Materials/01 - Default.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_PlatformWagon_Black_13_4_BlueContainer (1)/Trine01/TrainMetro_London_Glavn_Glass
+TrainMetro_London_Interior_D  x24  [Standard | TrainMetro_London_Interior_D 512x512 | color CCCCCC]
+    asset: Assets/Materials/TrainMetro_London_Interior_D.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_PlatformWagon_Black_13_4_BlueContainer (1)/Trine01/TrainMetro_London_Glavn_Interior
+Character_Diffuse (1) 5  x23  [Standard | Character_Diffuse (1) 512x512 | color FFFFFF]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 5.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Lvl1Passenger/F_0163 Final/Character.009
+Character_Diffuse (1) 23  x22  [Standard | Character_Diffuse 512x512 | color D4D4D4]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 23.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Characters/Character 9/0.019
+Character_Diffuse (1) 20  x21  [Standard | Character_Diffuse 512x512 | color FFFFFF]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 20.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Characters/Character 4/0.018
+Material__3024  x20  [Standard | - | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Material__3024.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box198
+Material__3025  x20  [Standard | - | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Material__3025.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box198
+Character_Diffuse (1) 2  x20  [Standard | Character_Diffuse (1) 512x512 | color DBD6D6]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 2.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Characters/F_0040 Final/Paris
+2nd 4 buildings  x19  [Standard | 2nd 4 buildings 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/2nd 4 buildings.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box351
+stall 4  x19  [Standard | stall 4 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/stall 4.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/stall007
+Character_Diffuse (1) 9  x19  [Standard | Character_Diffuse (1) 512x512 | color EEEDED]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 9.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Characters/F_0015 Final/Character.017
+Character_Diffuse (1) 18  x19  [Standard | Character_Diffuse 512x512 | color E2E1E1]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 18.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Characters/Character 6/0.013
+Character_Diffuse  x19  [Standard | Character_Diffuse 512x512 | color E0E0E0]
+    asset: Assets/FBX/Materials/Character_Diffuse.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Characters/F_0021 Final/Darcey_polySurface1.001
+199_iron metal plate texture-seamless  x18  [Standard | 199_iron metal plate texture-seamless 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/199_iron metal plate texture-seamless.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/lpf_r2
+apartmentF_tex  x18  [Standard | apartmentF_tex 512x512 | color DDC5B0]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/apartmentF_tex.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object_apartmentF_tex_jpg
+stall 3  x18  [Standard | stall 2 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/stall 3.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/stall006
+TexturesCom_SandPebbles0076_1_seamless_S  x18  [Standard | TexturesCom_SandPebbles0076_1_seamless_S 512x512 | color FFFFFF]
+    asset: Assets/Env/TexturesCom_SandPebbles0076_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/plane_train_/Object518
+diffuse  x17  [Standard | diffuse 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/diffuse.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/clock
+house_1  x17  [Standard | house_1 512x512 | color C3C3C3]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/house_1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object_house_1_jpg
+TexturesCom_Grass0169_1_seamless_S__1_  x17  [Standard | TexturesCom_Grass0169_1_seamless_S (1) 512x512 | color C1D1BD]
+    asset: Assets/Env/TexturesCom_Grass0169_1_seamless_S__1_.mat
+    roots: Train Environment   e.g. Train Environment/plane_train_/Object501
+TexturesCom_Rails0025_1_seamless_S  x17  [Standard | TexturesCom_Rails0025_1_seamless_S 512x512 | color FFFFFF]
+    asset: Assets/Env/TexturesCom_Rails0025_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/plane_train_/Object536
+Filler_Buildings_1  x16  [Standard | Filler_Buildings_1 512x512 | color FAFAFA]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Filler_Buildings_1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Filler_Apartments2
+74_dirty metal rufing texture-seamless  x16  [Standard | 74_dirty metal rufing texture-seamless 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/74_dirty metal rufing texture-seamless.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/lpr_4
+Red_Color  x16  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Wheel_1/Ring/pCube871
+Wheel_White  x16  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Wheel_1/Ring/pCube871
+Wheel_Gray  x16  [Standard | - | color 303030]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Wheel_1/Ring/pPipe4
+Wheel_Black  x16  [Standard | - | color 080808]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Wheel_1/Tier
+FIRST 4 BUILDINGS  x15  [Standard | FIRST 4 BUILDINGS 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/FIRST 4 BUILDINGS.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box447
+14_rock moss texture-seamless  x15  [Standard | 14_rock moss texture-seamless 512x512 | color A6D49B]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/14_rock moss texture-seamless.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane1994
+Untitled_1_default_BaseColor  x14  [Standard | Untitled_1_default_BaseColor 512x512 | color BACFB8]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Untitled_1_default_BaseColor.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/_gltfNode_0
+Train .1  x14  [Standard | Locomotive_01_Color_04_3 1024x1024 | color FFFFFF]
+    asset: Assets/NewAssets/Train .1.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/DummyTrain (1)/s_Locomotive_01_Blue/Locomotive_01
+Train .2  x14  [Standard | Locomotive_01_Color_04_4 (3) 1024x1024 | color FFFFFF]
+    asset: Assets/NewAssets/Train .2.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/DummyTrain (1)/s_Locomotive_01_Blue/Locomotive_01
+Train .3  x14  [Standard | Locomotive_01_Color_04_2 2048x2048 | color FFFFFF]
+    asset: Assets/NewAssets/Train .3.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/DummyTrain (1)/s_Locomotive_01_Blue/Locomotive_01
+230_iron metal plate texture-seamless  x13  [Standard | 230_iron metal plate texture-seamless 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/230_iron metal plate texture-seamless.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/lpf_r1
+fields  x13  [Unlit/Transparent Cutout | fields 256x512 | color -]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/fields.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane1843
+TexturesCom_RockGrassy0142_2_seamless_S  x13  [Standard | TexturesCom_RockGrassy0142_2_seamless_S 512x512 | color BEDBBD]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_RockGrassy0142_2_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane2025
+White1  x12  [Standard | - | color 909090]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/Back
+Second_Body_Color  x12  [Standard | - | color 0D0D0D]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/Mirrors/Left_Side_Mirror
+Character_Diffuse (4)hhh  x11  [Standard | Character_Diffuse (4)hhh 512x512 | color FFFFFF]
+    asset: Assets/Materials/Character_Diffuse (4)hhh.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/dsx (1)/Shirt
+TexturesCom_Pavement_PaintedConcrete8_512_albedo  x10  [Standard | TexturesCom_Pavement_PaintedConcrete8_512_albedo 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Pavement_PaintedConcrete8_512_albedo.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Cube_000_Cube_010
+BaseAlbedo  x10  [Standard | BaseAlbedo 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BaseAlbedo.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Cube_002
+TexturesCom_RocksVarious0094_7_seamless_S  x10  [Standard | TexturesCom_RocksVarious0094_7_seamless_S 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_RocksVarious0094_7_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane1851
+Container_Blue_12_19  x10  [Standard | 12_19_Container_Color_Blue 512x512 | color CCCCCC]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Container_Blue_12_19.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_PlatformWagon_Black_13_4_BlueContainer (1)
+PlatformWagon_Black_13_4  x8  [Standard | 13_4_PlatformWagon_Color_Black 512x512 | color CCCCCC]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/PlatformWagon_Black_13_4.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_PlatformWagon_Black_13_4_BlueContainer (1)
+Wheel_Gray  x8  [Standard | - | color 303030]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Wheel_1/Ring/pPipe4
+Wheel_Black  x8  [Standard | - | color 080808]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Wheel_1/Tier
+Second_Body_Color  x8  [Standard | - | color 0D0D0D]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Back
+Red_Color  x8  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Wheel_1
+Wheel_White  x8  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Wheel_1
+Wheel_Gray  x8  [Standard | - | color 303030]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Wheel_1
+Wheel_Black  x8  [Standard | - | color 080808]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Wheel_1
+Second_Body_Color  x8  [Standard | - | color 0D0D0D]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+Red_Color  x8  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Wheel_1
+Wheel_White  x8  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Wheel_1
+Wheel_Gray  x8  [Standard | - | color 303030]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Wheel_1
+Wheel_Black  x8  [Standard | - | color 080808]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Wheel_1
+Red_Color  x8  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Wheel_1
+Wheel_White  x8  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Wheel_1
+Wheel_Gray  x8  [Standard | - | color 303030]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Wheel_1
+Wheel_Black  x8  [Standard | - | color 080808]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Wheel_1
+TexturesCom_Farmland0008_1_seamless_S  x7  [Standard | TexturesCom_Farmland0008_1_seamless_S 512x512 | color EEEEEE]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Farmland0008_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bfp
+TexturesCom_Farmland0004_1_seamless_S (1)  x7  [Standard | TexturesCom_Farmland0004_1_seamless_S (1) 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Farmland0004_1_seamless_S (1).mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bfp001
+TexturesCom_Farmland0025_1_seamless_S  x7  [Standard | TexturesCom_Farmland0025_1_seamless_S 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Farmland0025_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bfp002
+house_02  x7  [Standard | house_02 512x512 | color E5E5E5]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/house_02.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object_house_02_jpg
+BBB 5 WALL  x6  [Standard | BBB 5 WALL 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB 5 WALL.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_2
+58_painted dirty metal texture-seamless  x6  [Standard | 58_painted dirty metal texture-seamless 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/58_painted dirty metal texture-seamless.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box249
+Material__614  x6  [Standard | - | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Material__614.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object050
+b3  x6  [Standard | b3 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/b3.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object192
+b6  x6  [Standard | b6 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/b6.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object193
+b8  x6  [Standard | b8 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/b8.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object194
+b9  x6  [Standard | b9 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/b9.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object195
+b11  x6  [Standard | b11 512x512 | color D6D6D6]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/b11.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object196
+LM_Pawnshop  x6  [Standard | LM_Pawnshop 512x256 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/LM_Pawnshop.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/pasted__polySurface804.001
+PlatformWagon_Red_13_4  x6  [Standard | 13_4_PlatformWagon_Color_Red 512x512 | color CCCCCC]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/PlatformWagon_Red_13_4.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_PlatformWagon_Red_13_4_BlueContainer (1)
+Second_Body_Color  x6  [Standard | - | color 0D0D0D]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/Mirrors/Left_Side_Mirror
+Locomotive_01_Blue_Black  x6  [Standard | Locomotive_01_Color_03 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Locomotive_01/Materials/Locomotive_01_Blue_Black.mat
+    roots: Lvl2, Lvl4   e.g. Lvl2/AITrain  /s_Locomotive_01_Blue/Locomotive_01/Locomotive_01_LOD_0
+Police_Black  x6  [Standard | - | color 151515]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Second_Body_Color  x6  [Standard | - | color 0D0D0D]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+_497cf374499741e096242c60b124319f_01___Default  x5  [Standard | - | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/_497cf374499741e096242c60b124319f_01___Default.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box249
+TexturesCom_Roads0101_1_seamless_S  x5  [Standard | TexturesCom_Roads0101_1_seamless_S 512x256 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_Roads0101_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane004
+Train_MainTex  x5  [Standard | Train_MainTex 512x512 | color C0C0C0]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Train_MainTex.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/LOD
+ParticleSystem_Additive_Emission  x5  [Standard | Default-Particle 64x64 | color FFFFFF]
+    asset: Assets/Fps/Materials/ParticleSystem_Additive_Emission.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/TrainLvl1/s_Locomotive_01_Blue/CollisionTimeline/Cam
+Character_Diffuse (1)  x5  [Standard | Character_Diffuse (1) 512x512 | color EEEEEE]
+    asset: Assets/FBX/Materials/Character_Diffuse (1).mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Lvl1Passenger/M_0115 Final/Character.005
+Character_Diffuse (1) 1  x5  [Standard | Character_Diffuse (1) 512x512 | color DBDADA]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 1.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Lvl1Passenger/M_0032 Final/mesh1_polySurface1.001
+Character_Diffuse (1) 16  x5  [Standard | Character_Diffuse 512x512 | color D6D6D6]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 16.mat
+    roots: Lvl1, Lvl2, Lvl3, Lvl4   e.g. Lvl1/Lvl1Passenger/Character 3/0.009
+BBB 5 R  x4  [Standard | BBB 5 R 512x512 | color 656565]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB 5 R.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_3
+BBB 5 SHOP 1  x4  [Standard | BBB 5 SHOP 1 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB 5 SHOP 1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_5
+Motel_Texture  x4  [Standard | Motel_Texture 512x256 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Motel_Texture.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Motel_Building002
+tree png  x4  [Standard | tree png 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/tree png.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object559
+LM_FishFactory  x4  [Standard | LM_FishFactory 512x512 | color 939393]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/LM_FishFactory.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/pasted__pCube26
+_2  x4  [Autodesk Interactive | 2 512x512 | color FFFFFF]
+    asset: Assets/Env/plane_train_.fbx
+    roots: Train Environment   e.g. Train Environment/plane_train_/Object542
+Container_Green_12_19  x4  [Standard | 12_19_Container_Color_Green 512x512 | color CCCCCC]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Shared/Models/Materials/Container_Green_12_19.mat
+    roots: Lvl0, Lvl1, Lvl2, Lvl4   e.g. Lvl0/StartTimelineLvl_0/Timelinelvl0/DummyTrain/s_PlatformWagon_Black_13_4_GreenContainer (1)
+Front_Lights_Color  x4  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/polySurface41
+Windows_Color  x4  [Standard | - | color 08090C]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/polySurface43
+Third_Cody_Color  x4  [Standard | - | color 636363]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/polySurface45
+Back_Light_Color  x4  [Standard | - | color 450000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/polySurface49
+Pink_Body_Color  x4  [Standard | - | color CC0044]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl3, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Body/polySurface59
+Police_Black  x4  [Standard | - | color 151515]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/Left_Side_Police_Text
+White1  x4  [Standard | - | color 909090]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/Mirrors/Left_Side_Mirror
+Poice_Blue  x4  [Standard | - | color 001139]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Back
+PoliceWhite  x4  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+White1  x4  [Standard | - | color 909090]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Third_Cody_Color  x4  [Standard | - | color 636363]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+White1  x4  [Standard | - | color 909090]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+White1  x4  [Standard | - | color 909090]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+tunnel tax new 1  x3  [Standard | tunnel tax new 1 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/tunnel tax new 1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object311
+Character_Diffuse (1) 17  x3  [Standard | Character_Diffuse 512x512 | color E2DDDD]
+    asset: Assets/FBX/Materials/Character_Diffuse (1) 17.mat
+    roots: Lvl1, Lvl2, Lvl3   e.g. Lvl1/Lvl1Passenger/Character 5/0.014
+shlakbaum_textrure  x3  [Standard | shlakbaum_textrure 512x512 | color FFFFFF]
+    asset: Assets/NewAssets/Barrier/source/Materials/shlakbaum_textrure.mat
+    roots: Lvl1, Lvl2, Lvl3   e.g. Lvl1/shlak_b (2)
+BBB2  x2  [Standard | BBB2 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB2.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_2
+BBB3  x2  [Standard | BBB3 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB3.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_3
+BBB4  x2  [Standard | BBB4 512x256 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB4.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_4
+BBB 5  x2  [Standard | BBB 5 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB 5.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_5
+BBB 6  x2  [Standard | BBB 6 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BBB 6.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/bbb_6
+maxresdefault  x2  [Standard | maxresdefault 512x256 | color ADADAD]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/maxresdefault.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box653
+curve bridge 1  x2  [Standard | curve bridge 1 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/curve bridge 1.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Brigde
+hotelatlas  x2  [Standard | hotelatlas 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/hotelatlas.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/hotel
+AZE_BAKU_BAKINSKIY-ZD-VOKZAL_S  x2  [Standard | AZE_BAKU_BAKINSKIY-ZD-VOKZAL_S 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/AZE_BAKU_BAKINSKIY-ZD-VOKZAL_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/LAHORE_ST
+LM_Projects  x2  [Standard | LM_Projects 512x512 | color 737373]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/LM_Projects.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/pasted__pCube20
+TexturesCom_SoilBeach0087_1_seamless_S  x2  [Standard | TexturesCom_SoilBeach0087_1_seamless_S 512x512 | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_SoilBeach0087_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane2034
+apartmentD_tex  x2  [Standard | apartmentD_tex 512x512 | color 909090]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/apartmentD_tex.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/RigModels_Apartment
+BaseColor  x2  [Standard | BaseColor 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/BaseColor.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Windmill
+Water2  x2  [Autodesk Interactive | Water2 512x512 | color FFFFFF]
+    asset: Assets/Env/plane_train_.fbx
+    roots: Train Environment   e.g. Train Environment/plane_train_/Object498
+Stopblock_01  x2  [Standard | Stopblock_01_Base_Color 512x512 | color FFFFFF]
+    asset: Assets/WSM Game Studio/Train Controller_v3/Railroad Builder/Models/Materials/Stopblock_01.mat
+    roots: Lvl1   e.g. Lvl1/AIRailroadBuilderlvl1/StartingCap/Stopblock_01_low
+lambert29  x2  [Standard | - | color 141010]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Ground
+lambert30  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Racing Car.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Standard Racing Car (1)/Ground
+Police_Lights_White  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/Police_Lights
+Police_Light_Red  x2  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/Police_Lights
+Police_Light_blue  x2  [Standard | - | color 003BCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/Police_Lights
+Front_Lights_Color  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/polySurface41
+Windows_Color  x2  [Standard | - | color 08090C]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/polySurface43
+Third_Cody_Color  x2  [Standard | - | color 636363]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/polySurface45
+Back_Light_Color  x2  [Standard | - | color 450000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/polySurface49
+Police_Truck_Color  x2  [Standard | - | color 121C30]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Body/polySurface59
+Gray  x2  [Standard | - | color 151515]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Police Monster Truck.fbx
+    roots: Lvl2, Lvl4   e.g. Lvl2/Police Monster Truck (1)/Monster_Truck_chassis/pCube877
+Police_Light_Black  x2  [Standard | - | color 0C0C0C]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Police_Light_Red  x2  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Police_Light_blue  x2  [Standard | - | color 003BCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Front_Lights_Color  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Windows_Color  x2  [Standard | - | color 08090C]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Third_Cody_Color  x2  [Standard | - | color 636363]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Back_Light_Color  x2  [Standard | - | color 450000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Super Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Super Police Car/Body/Body
+Front_Lights_Color  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+Windows_Color  x2  [Standard | - | color 08090C]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+Back_Light_Color  x2  [Standard | - | color 450000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+Body_Color_Green  x2  [Standard | - | color 7DCC00]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+Black1  x2  [Standard | - | color 0A0A0A]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Sports Racing Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Sports Racing Car/Body/Body
+Police_Lights_White  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Police_Light_Red  x2  [Standard | - | color CC0000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Police_Light_blue  x2  [Standard | - | color 003BCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Front_Lights_Color  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Windows_Color  x2  [Standard | - | color 08090C]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Third_Cody_Color  x2  [Standard | - | color 636363]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Back_Light_Color  x2  [Standard | - | color 450000]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+Police_White  x2  [Standard | - | color CCCCCC]
+    asset: Assets/NewAssets/Low Poly Cars/Models/Standard Police Car.fbx
+    roots: Lvl3   e.g. Lvl3/DummyCars/Standard Police Car/Body/Body
+vokz_Egor.tga  x1  [Standard | vokz_Egor.tga 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/vokz_Egor.tga.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Box001
+vokzal_fin  x1  [Standard | vokzal_fin 512x512 | color B7B7B7]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/vokzal_fin.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object001
+TexturesCom_WaterFoam0001_1_seamless_S  x1  [Standard | TexturesCom_WaterFoam0001_1_seamless_S 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_WaterFoam0001_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object336
+TexturesCom_SandPebbles0076_1_seamless_S  x1  [Standard | TexturesCom_SandPebbles0076_1_seamless_S 512x512 | color C8C8C8]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/TexturesCom_SandPebbles0076_1_seamless_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object498
+Water2  x1  [Standard | Water2 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Water2.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object498
+Material__4380  x1  [Standard | - | color 808080]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/Material__4380.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Object710
+images (2)  x1  [Standard | images (2) 256x256 | color CCCCCC]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/images (2).mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/Plane
+ITA_TRIESTE_PREFETTURA-DI-TRIEST_S  x1  [Standard | ITA_TRIESTE_PREFETTURA-DI-TRIEST_S 512x512 | color B7B7B7]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/ITA_TRIESTE_PREFETTURA-DI-TRIEST_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/station_4
+S  x1  [Standard | S 512x512 | color FFFFFF]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/station_5
+ITA_TURIN_PALAZZO-CITA_S  x1  [Standard | ITA_TURIN_PALAZZO-CITA_S 512x512 | color DBDBDB]
+    asset: Assets/Env/okay TRAIN ENV1.fbm/Materials/ITA_TURIN_PALAZZO-CITA_S.mat
+    roots: Train Environment   e.g. Train Environment/okay set TRAIN ENV1/station_6
