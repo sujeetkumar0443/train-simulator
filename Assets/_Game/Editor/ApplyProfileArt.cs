@@ -23,13 +23,16 @@ public static class ApplyProfileArt
             sprites[i] = AssetDatabase.LoadAssetAtPath<Sprite>(path);
         }
 
-        string[] guids = AssetDatabase.FindAssets("t:Scene MainMenu");
-        if (guids.Length == 0) { Debug.LogError("MainMenu scene not found"); return; }
         if (!EditorSceneManager.SaveCurrentModifiedScenesIfUserWantsTo()) return;
-        EditorSceneManager.OpenScene(AssetDatabase.GUIDToAssetPath(guids[0]));
-
-        var pd = Object.FindFirstObjectByType<ProfileData>(FindObjectsInactive.Include);
-        if (pd == null) { Debug.LogError("ProfileData not found in MainMenu scene"); return; }
+        ProfileData pd = null;
+        foreach (var bs in EditorBuildSettings.scenes)
+        {
+            if (string.IsNullOrEmpty(bs.path)) continue;
+            EditorSceneManager.OpenScene(bs.path);
+            pd = Object.FindFirstObjectByType<ProfileData>(FindObjectsInactive.Include);
+            if (pd != null) { Debug.Log("[Profile] found ProfileData in " + bs.path); break; }
+        }
+        if (pd == null) { Debug.LogError("ProfileData not found in any build scene"); return; }
 
         int set = 0;
         set += Apply(pd.countryButtons, sprites);
